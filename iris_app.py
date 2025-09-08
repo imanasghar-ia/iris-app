@@ -4,10 +4,13 @@ Simple Streamlit ML App with Iris Dataset
 
 import streamlit as st  # for app UI
 import pandas as pd  # data handling
+import matplotlib.pyplot as plt
+import seaborn as sns
 from sklearn.datasets import load_iris  # dataset
 from sklearn.model_selection import train_test_split  # split train/test
 from sklearn.ensemble import RandomForestClassifier  # model
 from sklearn.metrics import accuracy_score  # evaluation
+
 
 # -----------------------------
 # Load dataset
